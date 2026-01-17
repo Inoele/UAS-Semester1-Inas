@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Seminar Teknologi 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="promosi">
+    🔥 Limited Seat! Daftar sekarang sebelum penuh! 🔥
+</div>
+    <div class="hero">
+        <span class="limited">LIMITED SEAT</span>
+    <h1>Seminar Teknologi 2026</h1>
+    <p class="tagline">Upgrade Skill AI untuk Gen Z 🚀</p>
+    <p>diselenggarakan oleh Inas Samia Ashalina</p>
+</div>
+
+<div class="container">
+
+    <button type="button" id="darkModeBtn" class="mode-gelap">🌙</button>
+
+    <h1>Seminar Teknologi 2026</h1>
+    <h2>STIKOM EL RAHMA</h2>
+    <h3>Memanfaatkan Teknologi AI Untuk Gen Z</h3>
+
+    <p>Seminar ini diadakan untuk mengembangkan kemampuan mahasiswa dalam bidang teknologi</p>
+    <p>Tanggal: 2 Maret 2026</p>
+    <p>Lokasi: RAB 2 STIKOM EL RAHMA</p>
+
+    <h2>Form Pendaftaran Seminar</h2>
+
+    <form id="formPendaftaran">
+        <input type="text" id="nama" placeholder="Nama Lengkap">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="hp" placeholder="Nomor HP">
+
+        <select id="kategori">
+            <option value="">Pilih Kategori</option>
+            <option value="Mahasiswa">Mahasiswa El Rahma</option>
+            <option value="Umum">Umum</option>
+        </select>
+
+       <button type="submit" id="btnDaftar">Daftar Sekarang!</button>
+    </form>
+
+    <p id="pesan"></p>
+
+    <p>Jumlah Peserta Yang Terdaftar : <span id="jumlah">0</span> / 50</p>
+    <div class="progress-box">
+    <div id="progressBar"></div>
+</div>
+
+    <h2>Daftar Peserta Yang Hadir</h2>
+    <p>mereka sudah, kamu kapan?</p>
+    <ul id="listPeserta"></ul>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<a href="#formPendaftaran" class="fab">Daftar</a>
+</body>
+</html>
